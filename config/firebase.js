@@ -16,12 +16,12 @@ import AsyncStorage from
     '@react-native-async-storage/async-storage';
 
 const firebaseConfig = {
-    apiKey: "KENDI_API_KEY_DEGERINIZ",
-    authDomain: "KENDI_AUTH_DOMAIN_DEGERINIZ",
-    projectId: "KENDI_PROJECT_ID_DEGERINIZ",
-    storageBucket: "KENDI_STORAGE_BUCKET_DEGERINIZ",
-    messagingSenderId: "KENDI_SENDER_ID_DEGERINIZ",
-    appId: "KENDI_APP_ID_DEGERINIZ",
+    apiKey: "AIzaSyBuGX6QvaDVRRPxE8HXI8Jxa8i_9bDZTVw",
+    authDomain: "fittrack-1e977.firebaseapp.com",
+    projectId: "fittrack-1e977",
+    storageBucket: "fittrack-1e977.firebasestorage.app",
+    messagingSenderId: "1034147592650",
+    appId: "1:1034147592650:web:90c1784b155b4411ad7733",
 };
 
 const app = getApps().length
